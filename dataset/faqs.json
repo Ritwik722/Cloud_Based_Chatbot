@@ -1,0 +1,91 @@
+[
+    {
+        "intent": "admissions_requirements",
+        "q": "What are the admission requirements for B.Tech IT?",
+        "alt": [
+            "Eligibility for B.Tech IT admission?",
+            "Requirements for undergraduate IT program",
+            "What do I need for admission to IT?"
+        ],
+        "ans": "Eligibility: 10+2 with PCM and minimum 60% aggregate. Entrance exam score as per university policy. Documents: mark sheets, ID, photos.",
+        "tags": ["admissions", "ug"],
+        "conf": 0.45  
+    },
+
+    {
+        "intent": "application_deadlines",
+        "q": "What is the last date to submit the admission form?",
+        "alt": [
+            "Application deadline?",
+            "When is the final date for form submission?",
+            "Last day to apply?"
+        ],
+        "ans": "Admissions application deadline: 10 June (UG) and 15 July (PG). Check the portal for updates.",
+        "tags": ["admissions", "dates"],
+        "conf": 0.45
+    },
+
+    {
+        "intent": "fees_and_payment",
+        "q": "How can I pay my semester fees?",
+        "alt": [
+            "Fee payment options",
+            "How to pay college fees",
+            "Tuition payment methods"
+        ],
+        "ans": "Pay via online portal (net banking/UPI/card). Offline challan accepted at banks.",
+        "tags": ["finance"],
+        "conf": 0.45
+    },
+
+    {
+        "intent": "exam_form_dates",
+        "q": "When are exam forms available?",
+        "alt": [
+            "Exam form dates",
+            "When to fill exam application",
+            "Exam registration window"
+        ],
+        "ans": "Exam form window opens 20 Sept–05 Oct for odd semester; 15 Feb–01 Mar for even semester. Late fee after Due Date.",
+        "tags": ["exams", "dates"],
+        "conf": 0.45
+    },
+
+    {
+        "intent": "transcripts_request",
+        "q": "How do I request transcripts?",
+        "alt": [
+            "Apply for transcript",
+            "Get my transcript",
+            "Transcript procedure"
+        ],
+        "ans": "Submit a request on the alumni services portal with ID proof. Processing time: 7–10 working days. Fee: ₹300 per copy.",
+        "tags": ["records"],
+        "conf": 0.45
+    },
+
+    {
+        "intent": "hostel_application",
+        "q": "How to apply for hostel?",
+        "alt": [
+            "Hostel admission process",
+            "Apply for hostel room"
+        ],
+        "ans": "Apply via hostel portal with preferences. Allotment based on distance and availability. Security deposit ₹5,000.",
+        "tags": ["hostel"],
+        "conf": 0.45
+    },
+
+    {
+        "intent": "contact_admin",
+        "q": "How can I contact the college administration?",
+        "alt": [
+            "Admin contact details",
+            "Where to reach admin office",
+            "Administration phone"
+        ],
+        "ans": "Email: admin@college.edu, Phone: +91-11-4000-0000, Office hours: Mon–Fri 10:00–16:00.",
+        "tags": ["contact"],
+        "conf": 0.45
+    }
+]
